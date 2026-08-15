@@ -1,3 +1,36 @@
 body{
     background-color: yellowgreen;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1{
+    text-align: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+input, button{
+    padding: 1rem;
+    border-radius: 20px;
+    border:1px solid gray;
+    font-size: 1rem;
+}
+
+input{
+width: 80%;
+}
+
+button{
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: white;
+    color: yellowgreen;
+    border: none;
 }

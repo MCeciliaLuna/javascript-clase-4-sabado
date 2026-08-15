@@ -1,6 +1,6 @@
-console.log("HOLA MUNDO");
+//console.log("HOLA MUNDO");
 
-const familiares = [
+let familiares = [
     { nombre: "María", apellido: "González", edad: 45 },
     { nombre: "Juan", apellido: "González", edad: 17 },
     { nombre: "Ana", apellido: "González", edad: 32 },
@@ -11,10 +11,12 @@ const familiares = [
     { nombre: "Ester", apellido: "Villafañe", edad: 10 },
 ];
 
+//METODOS js
+
 familiares.forEach(
     function (familiar) {
         const familiarEdad = familiar.nombre + " " + (familiar.edad + 1);
-        console.log("EDADES AÑO 2027", familiarEdad)
+        //console.log("EDADES AÑO 2027", familiarEdad)
     })
 
 const mayoresDeEdad = familiares.filter(
@@ -35,6 +37,33 @@ const familiaresLuna = familiares.filter(
     }
 )
 
-console.log(mayoresDeEdad)
-console.log(menoresDeEdad)
-console.log(familiaresLuna)
+//console.log(mayoresDeEdad)
+//console.log(menoresDeEdad)
+//console.log(familiaresLuna)
+
+familiares = familiares.map(
+    function(familiar) {
+    familiar.club = "boca"
+    return familiar;
+});
+
+//console.log(familiares)
+
+//---------------------------------------
+
+
+//DOM JAVASCRIPT
+
+console.log(document.title);
+
+const emailUsuario = document.getElementById("email")
+const contraseñaUsuario = document.getElementById("password")
+
+const usuarioLogueado = () => {
+    const usuario = {
+        email: emailUsuario.value,
+        password: contraseñaUsuario.value
+    }
+    console.log(usuario)
+}
+
